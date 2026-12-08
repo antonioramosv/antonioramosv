@@ -41,8 +41,6 @@
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)](https://docs.claude.com/en/docs/claude-code/overview)
 [![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white)](https://elevenlabs.io/docs)
 
-<sub><em>Aviso legal: sigo aprendiendo cada día: sé lo que quiero construir y me apaño para construirlo. Si ves algo raro en mi código, probablemente sea intencionado. Probablemente.</em></sub>
-
 ---
 
 ### Proyectos
